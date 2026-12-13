@@ -66,8 +66,8 @@ I'm Sayem Hasan, a final-year Computer Science & Engineering student at <b>BRAC 
 
 <h3>Dhaka snapshot <img src="https://cdn-icons-png.flaticon.com/512/197/197563.png" width="13"/></h3>
 <p>
-Currently, the weather is: <b>25°C, <i>clear sky</i></b></br>
-Today, the sun rises at <b>06:30</b> and sets at <b>17:12</b>.
+Currently, the weather is: <b>21°C, <i>partly cloudy</i></b></br>
+Today, the sun rises at <b>06:31</b> and sets at <b>17:13</b>.
 </p>
 
 <h3>Contribution snake</h3>
@@ -88,7 +88,7 @@ Today, the sun rises at <b>06:30</b> and sets at <b>17:12</b>.
 ------------
 <p align="center">
 This <i>README</i> file is generated <b>every 3 hours</b>!</br>
-Last refresh: Saturday 12 December at 16:47 GMT+6
+Last refresh: Sunday 13 December at 09:23 GMT+6
 </p>
 <p align="center">
   <img src="https://github.com/SayemHasan74/SayemHasan74/actions/workflows/readme-build.yml/badge.svg" />
